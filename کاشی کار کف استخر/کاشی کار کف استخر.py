@@ -14,7 +14,7 @@ x,y = 5, 4
 area_tile = x * y
 area_uni = n * m 
 
-result = int(area_uni / area_tile)
+result = (n // 5) * (m // 4)
 
 print(result)
 
