@@ -23,4 +23,4 @@ Each Python file has its own folder with a short README.
 | [variables_in_output](variables_in_output/README.md) | Formatting values with `%`, `.format()`, and f-strings |
 | [شطرنج حرفه‌ای](%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%20%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C/README.md) | Quera chess pieces solution |
 | [کاشی کار کف استخر](%DA%A9%D8%A7%D8%B4%DB%8C%20%DA%A9%D8%A7%D8%B1%20%DA%A9%D9%81%20%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1/README.md) | Quera pool tiles solution |
- [behruz_broken_printer](https://github.com/enigma888ht/python-learning/tree/main/behruz%20broken%20printer) | His printer is broken |
+ [behruz_broken_printer](https://github.com/enigma888ht/python-learning/tree/main/behruz%20broken%20printer) | His printer is broken | [Tidy up](https://github.com/enigma888ht/python-learning/tree/main/tidy%20up) | in this drectory I learn about how to tidy up code 
